@@ -15,7 +15,7 @@
 	"engines": {
 		"node": ">=22.20.0"
 	},
-	"packageManager": "pnpm@10.28.0",
+	"packageManager": "pnpm@12.31.0",
 	"scripts": {
 		"skills": "node --import tsx src/index.ts",
 		"validate": "node --import tsx src/index.ts validate",
